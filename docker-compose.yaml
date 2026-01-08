@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:latest
+    container_name: postgres_cadastro_pessoas
+    environment:
+      TZ: America/Cuiaba
+      POSTGRES_USER: cadastro_pessoas
+      POSTGRES_PASSWORD: cadastro_pessoas
+      POSTGRES_DB: cadastro_pessoas
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - dev-network
+
+volumes:
+  postgres_data:
+
+networks:
+  dev-network:
+    driver: bridge

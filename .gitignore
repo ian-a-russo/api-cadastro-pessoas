@@ -1,0 +1,100 @@
+# =========================
+# Build results
+# =========================
+bin/
+obj/
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# ASP.NET Core
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# =========================
+# Secrets / Environment
+# =========================
+secrets.json
+.env
+.env.*
+
+# =========================
+# EF Core
+# =========================
+Migrations/*.Designer.cs
+Migrations/*.Snapshot.cs
+
+# (se quiser versionar migrations, REMOVA as duas linhas acima)
+
+# =========================
+# Publish / Deploy
+# =========================
+publish/
+wwwroot/lib/
+
+# =========================
+# Test results
+# =========================
+TestResults/
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+*.coverage
+*.coveragexml
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.bak
+*.swp
